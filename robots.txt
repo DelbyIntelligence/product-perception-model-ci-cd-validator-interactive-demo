@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://delby.ai/perception-validator/sitemap.xml
